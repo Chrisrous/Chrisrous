@@ -6,6 +6,8 @@ I'm an IT application manager. In my spare time, I work on software projects, in
 
 I use AI-assisted development alongside version control, testing and documentation.
 
+[Portfolio website](https://chrisrous.github.io/) · [Chrisrous Projects](https://github.com/Chrisrous-Projects)
+
 ## Game mods
 
 | Project | Game | Description |
