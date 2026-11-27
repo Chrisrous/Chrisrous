@@ -1,4 +1,4 @@
-# Chrisrous
+![Chrisrous | Software, Game Dev & Modding](banner.png)
 
 ## About me
 
